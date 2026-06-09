@@ -65,7 +65,7 @@
     "mastercard"
   ],
   "peerDependencies": {
-    "axios": "1.13.5",
+    "axios": "1.17.0",
     "superagent": ">=5.0.0"
   },
   "peerDependenciesMeta": {
@@ -92,7 +92,7 @@
     "@types/superagent": "^8.1.9",
     "@typescript-eslint/eslint-plugin": "^8.46.3",
     "@typescript-eslint/parser": "^8.46.3",
-    "axios": "1.13.5",
+    "axios": "1.17.0",
     "babel-jest": "^30.2.0",
     "eslint": "^9.39.1",
     "globals": "^16.5.0",
